@@ -832,7 +832,7 @@ body:not(:has([data-page="home"].is-on)) .hd .gnb>li.cta>a:hover{background:var(
     <div class="wrap">
       <div class="pro-head">
         <div class="sec-head rv"><h2>Professional</h2><p class="ko">구성원 소개</p></div>
-        <p class="side-desc pro-say rv d1"><b>서울대 로스쿨 출신 대표변호사들이 직접 전담합니다.</b>격이 다른 법률서비스를 위해 IVY를 세웠습니다.</p>
+        <p class="side-desc pro-say rv d1"><b>대표변호사가 처음부터 끝까지 직접 맡습니다.</b>서울대 로스쿨 출신 변호사들이 로펌과 기업에서 쌓은 경험을 한 팀으로 모았습니다.</p>
       </div>
     </div>
     <div class="pro-band"><div class="wrap"><div class="pro-row" id="homePeople"></div></div></div>
@@ -1245,7 +1245,7 @@ function renderSub(){
 function renderPeople(id){
   var el = document.getElementById('peopleBody'), p = id && person(id);
   if(!p){
-    el.innerHTML = '<div class="pl-say rv"><b>서울대 로스쿨 출신 대표변호사들이 직접 전담합니다.</b><p>격이 다른 법률서비스를 위해 IVY를 세웠습니다.</p></div><div class="pl-grid">'+PEOPLE.map(function(q,i){
+    el.innerHTML = '<div class="pl-say rv"><b>대표변호사가 처음부터 끝까지 직접 맡습니다.</b><p>서울대 로스쿨 출신 변호사들이 로펌과 기업에서 쌓은 경험을 한 팀으로 모았습니다.</p></div><div class="pl-grid">'+PEOPLE.map(function(q,i){
       return '<a class="pl rv d'+(i%4)+'" href="#people-'+q.id+'">'+portrait(q,true)+'<h3>'+q.name+'<small>대표변호사</small></h3><p>'+esc(q.field)+'</p></a>';
     }).join('')+'</div>';
     return;
