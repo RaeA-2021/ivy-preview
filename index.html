@@ -1245,7 +1245,7 @@ function renderSub(){
 function renderPeople(id){
   var el = document.getElementById('peopleBody'), p = id && person(id);
   if(!p){
-    el.innerHTML = '<div class="pl-say rv"><p>서울대 로스쿨 출신 변호사들이 로펌과 기업에서 쌓은 경험을 한 팀으로 모았습니다.</p></div><div class="pl-grid">'+PEOPLE.map(function(q,i){
+    el.innerHTML = '<div class="pl-say rv"><b>실력으로 신뢰받는 팀.</b><p>서울대 로스쿨 출신 변호사들이 로펌과 기업에서 쌓은 경험을 한 팀으로 모았습니다.</p></div><div class="pl-grid">'+PEOPLE.map(function(q,i){
       return '<a class="pl rv d'+(i%4)+'" href="#people-'+q.id+'">'+portrait(q,true)+'<h3>'+q.name+'<small>대표변호사</small></h3><p>'+esc(q.field)+'</p></a>';
     }).join('')+'</div>';
     return;
