@@ -816,7 +816,7 @@ body:not(:has([data-page="home"].is-on)) .hd .gnb>li.cta>a:hover{background:var(
     <div class="bg" data-bg="hero"></div>
     <div class="hero-in">
       <h1>가장 유능한 팀이<br><span class="s">시작부터 결과까지</span></h1>
-      <p class="hero-lead">대형로펌 수준의 결과물을 합리적인 비용으로.<br>대표변호사 전원 서울대 로스쿨, <span style="white-space:nowrap">대형·전문 로펌과 기업 법무팀 출신</span></p>
+      <p class="hero-lead">대형로펌 수준의 결과물을 합리적인 비용으로.<br>대표변호사 전원 서울대 로스쿨.</p>
       <div class="hero-cta"><a class="f" href="#contact-form">상담 문의</a><a class="t" href="#practice-corp">업무분야 보기 →</a></div>
     </div>
     <div class="hero-vt" aria-hidden="true">Law Firm</div>
@@ -832,7 +832,7 @@ body:not(:has([data-page="home"].is-on)) .hd .gnb>li.cta>a:hover{background:var(
     <div class="wrap">
       <div class="pro-head">
         <div class="sec-head rv"><h2>Professional</h2><p class="ko">구성원 소개</p></div>
-        <p class="side-desc pro-say rv d1"><b>대표변호사가 처음부터 끝까지 직접 맡습니다.</b>서울대 로스쿨 출신 변호사들이 로펌과 기업에서 쌓은 경험을 한 팀으로 모았습니다.</p>
+        <p class="side-desc pro-say rv d1">서울대 로스쿨 출신 변호사들이 로펌과 기업에서 쌓은 경험을 한 팀으로 모았습니다.</p>
       </div>
     </div>
     <div class="pro-band"><div class="wrap"><div class="pro-row" id="homePeople"></div></div></div>
@@ -1245,7 +1245,7 @@ function renderSub(){
 function renderPeople(id){
   var el = document.getElementById('peopleBody'), p = id && person(id);
   if(!p){
-    el.innerHTML = '<div class="pl-say rv"><b>대표변호사가 처음부터 끝까지 직접 맡습니다.</b><p>서울대 로스쿨 출신 변호사들이 로펌과 기업에서 쌓은 경험을 한 팀으로 모았습니다.</p></div><div class="pl-grid">'+PEOPLE.map(function(q,i){
+    el.innerHTML = '<div class="pl-say rv"><p>서울대 로스쿨 출신 변호사들이 로펌과 기업에서 쌓은 경험을 한 팀으로 모았습니다.</p></div><div class="pl-grid">'+PEOPLE.map(function(q,i){
       return '<a class="pl rv d'+(i%4)+'" href="#people-'+q.id+'">'+portrait(q,true)+'<h3>'+q.name+'<small>대표변호사</small></h3><p>'+esc(q.field)+'</p></a>';
     }).join('')+'</div>';
     return;
