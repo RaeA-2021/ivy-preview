@@ -1174,7 +1174,7 @@ function whoLinks(ids){
   return ids.map(function(id){var p=person(id);return '<li><a href="#people-'+p.id+'">'+p.name+' 대표변호사 <small>'+esc(p.field)+'</small></a></li>'}).join('');
 }
 function locHTML(){
-  return '<div class="wrap loc-grid"><div><div class="sec-head rv"><h2>Location</h2><p class="ko">오시는 길</p><p class="desc">역삼역에서 가깝습니다.<br>방문 상담은 미리 시간을 정해 주시기 바랍니다.</p></div>'+
+  return '<div class="wrap loc-grid"><div><div class="sec-head rv"><h2>Location</h2><p class="ko">오시는 길</p></div>'+
     '<dl class="rv d1"><dt>Address</dt><dd>'+FIRM.addr+'<small>'+FIRM.subway+'</small></dd><dt>Tel</dt><dd>'+FIRM.tel+'</dd><dt>Fax</dt><dd>'+FIRM.fax+'</dd><dt>E-mail</dt><dd>'+FIRM.mail+'</dd></dl>'+
     '<a class="pill rv d2" target="_blank" rel="noopener" href="https://map.kakao.com/?q='+encodeURIComponent(FIRM.mapQ)+'">카카오맵에서 보기</a></div>'+
     (window.NO_EMBED
